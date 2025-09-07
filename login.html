@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: rgb(103, 112, 134)
+    }
+
+    .container {
+      background: black;
+      padding: 30px 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      width: 300px;
+    }
+
+    input[type="text"] {
+      padding: 10px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      outline: none;
+    }
+
+    input[type="text"]:focus {
+      border-color: #007BFF;
+    }
+  </style>
+</head>
+<body>
+  <form id="container">
+    <input type="text" placeholder="Email" id="email">
+    <input type="text" placeholder="Enter your password" id="passward">
+    <button id="submit">Submit</button>
+  </form>
+  <script>
+    let container = document.getElementById("container").addEventListener("")
+  </script>
+</body>
+</html>

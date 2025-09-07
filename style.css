@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  .background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+    background-image: url("https://teambuilding.com/blog/wp-content/uploads/2020/07/virtual-escape-room.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    filter: blur(2.5px);
+    z-index: -1; 
+  }
+  
+  .container {
+    height: 450px;
+    width: 600px;
+    background-color: rgb(103, 112, 134);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 100px auto;
+    box-shadow:  10px 10px 10px black;
+    position: relative;
+    z-index:1;
+    text-align: center;
+    animation: floatContainer 4s ease-in-out infinite ;
+  }
+  @keyframes floatContainer{
+    0%{
+      transform: translateY(0);
+    }
+    50%{
+      transform: translateY(-2.4rem);
+    }100%{
+      transform: translateY(0);
+    }
+  }
+  #container1 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 300px;
+  }
+  
+  #container2, #container3 {
+    width: 350px;
+    height: 350px;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    margin-top:35rem;
+  }
+  
+  h1{
+    font-size: 40px;
+    padding-top: 40px;
+    color: white;
+  }
+  h2{
+    font-size: 30px;
+    padding-top: 45px;
+    color: white;
+  }
+  #btn{
+    height: 60px;
+    width: 180px;
+    background-color: rgb(216, 247, 247);
+    margin-top: 60px;
+    font-size: 21px;
+    box-shadow:  10px 10px 10px black;
+    font-weight: bolder;
+  }
+  .background1{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+    background-image: url("https://media1.tenor.com/m/Akb0hKKKmW8AAAAC/celebrity-escape-room-nbc.gif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    filter: blur(2.5px);
+    z-index: -1; 
+  }

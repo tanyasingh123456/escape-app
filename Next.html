@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Puzzle Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .question {
+      text-align: center;
+      margin-top: 2rem;
+    }
+
+    .background {
+      height: 900px;
+      width: 800px;
+      background-color: black;
+      margin: 2rem auto;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      align-items: center;
+      border-radius: 10px;
+    }
+
+    .box {
+      width: 600px;
+      background-color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+      gap: 1rem;
+      border-radius: 10px;
+    }
+
+    .question-text {
+      font-size: 1.5rem;
+      text-align: center;
+    }
+
+    .input-box {
+      padding: 0.5rem;
+      font-size: 1rem;
+      width: 80%;
+    }
+
+    .submit-btn {
+      height: 2rem;
+      width: 9rem;
+      font-size: 1.3rem;
+    }
+
+    #timer-label,
+    #score-label,
+    #time-up {
+      color: white;
+      font-size: 20px;
+    }
+
+    #nextBtn {
+      font-size: 20px;
+    }
+    #end{
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="question">
+    <h3>Escape Room 2 Puzzle Questions</h3>
+  </div>
+
+  <div class="background">
+    <div class="box">
+        <h1 class="question-text">The more you take away from me, the bigger I get. What am I?</h1>
+        <input type="text" id="answer-img-alt" class="input-box" placeholder="Type your answer here..." />
+        <button id="submit-btn-1" class="submit-btn">Submit</button>
+    </div>
+
+    <div class="box">
+        <h1 class="question-text">I have hands, but no arms. I have a face, but no eyes. What am I?</h1>
+        <input type="text" id="answer-position" class="input-box" placeholder="Type your answer here..." />
+        <button id="submit-btn-2" class="submit-btn">Submit</button>
+    </div>
+
+    <p id="timer-label">Your Timer is: <span id="finalTimer">0</span></p>
+    <p id="time-up"></p>
+    <p id="score-label">Your score is: <span id="finalScore">0</span></p>
+    <button id="end">Submit </button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="script1.js"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Puzzle Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url("https://media.istockphoto.com/id/1270553917/vector/white-blank-space-center-and-colorful-rainbow-jigsaw-puzzles-piece-frame-background.jpg?s=612x612&w=0&k=20&c=iHifkm4BKKcfXs1lAlaMptTMRWaA8eJZFJsUmEfMy2E=");
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+
+    .question {
+      text-align: center;
+      margin-top: 2rem;
+    }
+
+    .background {
+      height: 800px;
+      width: 800px;
+      background-color: black;
+      margin: 2rem auto;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      align-items: center;
+      border-radius: 10px;
+
+    }
+
+    .bac {
+      height: auto;
+      width: 600px;
+      background-color: azure;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+      gap: 1rem;
+      border-radius: 10px;
+    }
+
+    #ques {
+      font-size: 1.5rem;
+      text-align: center;
+    }
+
+    #answer1 {
+      padding: 0.5rem;
+      font-size: 1rem;
+      width: 80%;
+    }
+    #answer {
+      padding: 0.5rem;
+      font-size: 1rem;
+      width: 80%;
+    }
+#btn1{
+  height: 2rem;
+    width: 9rem;
+    font-size: 1.3rem;
+}
+#btn2{
+    height: 2rem;
+    width: 9rem;
+    font-size: 1.3rem;
+}
+#para{
+    color: white;
+    font-size: 20px;
+}
+#score{
+  color: white;
+  font-size: 20px;
+}
+#shown{
+  color: white;
+  font-size: 20px;
+}
+#btn3{
+  font-size: 20px;
+}
+  </style>
+</head>
+<body>
+
+  <div class="question">
+    <h3>Escape Room1 Puzzle Question</h3>
+  </div>
+
+  <div class="background">
+    <div class="bac">
+        <h1 id="ques">I’m always around you but you can’t see me. You breathe me every second. What am I?</h1>
+        <input type="text" id="answer" placeholder="Type your answer here..." />
+        <button id="btn1">Submit</button>
+      </div>
+    <div class="bac">
+        <h1 id="ques">I have no eyes, but I help you see. What am I?</h1>
+        <input type="text" id="answer1" placeholder="Type your answer here..." />
+        <button id="btn2">submit</button>
+      </div>
+      <p id="para">Your Timer is:<span id="finalTimer">0</span></p>
+      <p id="shown"></p>
+      <p id="score">Your score is:<span id="finalScore">0</span></p>
+      <button id="btn3">Next</button>
+    </div>
+  <script src="script1.js"></script>
+</body>
+</html>
